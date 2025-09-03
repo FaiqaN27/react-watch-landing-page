@@ -41,7 +41,7 @@ Now open **[http://localhost:5173](http://localhost:5173)** in your browser.
 
 ## 📸 Preview
 
-(Add your screenshot here, e.g. `![WatchUp Landing Page](./public/ss.png)`)
+![WatchUp Screenshot](./public/ss.png)
 
 ## 📜 License
 
